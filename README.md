@@ -1,78 +1,31 @@
 COSTCO WEBSITE PROJECT
-======================
 
 PROJECT DESCRIPTION
--------------------
-This is a student-created website about Costco.
-The website contains three connected HTML pages.
-It demonstrates HTML structure and CSS styling.
+This is a three-page educational website about Costco. It was created using HTML and CSS to demonstrate website design principles and CSS properties.
 
 FILES INCLUDED
---------------
-1. index.html - Home page
-2. page1.html - About Costco
-3. page2.html - Worst Website Research
-4. styles.css - Stylesheet for all three pages
-5. README.txt - Project information and instructions
+1. index.html - Home page introducing Costco. It includes the updated Fresh Produce, Electronics, and Clothing and Essentials image links.
+2. page1.html - Information about Costco, its history, products, and CSS demonstrations.
+3. page2.html - Research about websites with unusual or dated designs and the design principle of contrast.
+4. styles.css - Controls the colors, fonts, spacing, layout, and positioning of all three pages.
 
 HOW TO OPEN THE WEBSITE
------------------------
-1. Make sure all five files are saved in the same folder.
+1. Keep all four files in the same folder.
 2. Open the folder on your computer.
-3. Double-click index.html to open the Home page.
-4. Use the navigation bar to visit Page 1 and Page 2.
+3. Double-click index.html to open the Home page in a web browser.
+4. Use the navigation bar to move between Home, Page 1, and Page 2.
 
-WEBSITE FEATURES
-----------------
+WEBSITE REQUIREMENTS DEMONSTRATED
 - Three connected HTML pages.
 - Navigation links on every page.
-- More than 10 pictures across the website.
+- At least 10 image elements across the website.
+- CSS Box Model: borders, padding, and margins.
+- Inline and block elements.
+- Float-left and float-right.
+- Relative positioning.
+- Absolute positioning.
 - Different background colors for each page.
-- CSS Box Model (content, padding, border, and margin).
-- Inline elements.
-- Block elements.
-- Float-left and float-right examples.
-- Relative positioning examples.
-- Absolute positioning examples.
-- Fixed positioning.
-- Sticky navigation bar.
-- Responsive design for smaller screens.
-- External links to other websites.
+- Research about poorly designed websites.
+- Design principle of contrast.
 
-BACKGROUND COLORS
------------------
-Home Page:
-Light Blue (#eaf3fb)
 
-Page 1:
-Light Green (#f1f7ed)
-
-Page 2:
-Light Pink (#ffdcf2)
-
-DESIGN AND STYLING
-------------------
-The website uses Costco-inspired blue, red, and white colors.
-Page 2 uses exaggerated bright colors to demonstrate
-design choices that can make a website difficult to use.
-
-IMAGE INFORMATION
------------------
-Images are loaded from online image links.
-An internet connection is required to display them.
-
-PROJECT PURPOSE
----------------
-The purpose of this project is to demonstrate knowledge
-of HTML and CSS, including page structure, navigation,
-images, backgrounds, spacing, positioning, and layout.
-
-DISCLAIMER
-----------
-This is an educational student project.
-It is not an official Costco website.
-  nav { gap: 4px; }
-  nav a { padding: 8px 10px; }
-  .hero img { height: 230px; }
-  .hero-label { left: 28px; bottom: 30px; }
-}
