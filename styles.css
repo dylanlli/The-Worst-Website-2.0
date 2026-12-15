@@ -1,155 +1,183 @@
-/* My simple but messy website */
+/* MY VERY BAD WEBSITE */
 
 body {
-    font-family: Arial, sans-serif;
-    margin: 10px;
+    font-family: Comic Sans MS, Arial;
+    margin: 0;
 }
 
-/* Different background colors */
+/* DIFFERENT PAGE COLORS */
 
 .home {
-    background-color: lightgreen;
+    background-color: lime;
 }
 
 .page-one {
-    background-color: pink;
+    background-color: hotpink;
 }
 
 .page-two {
-    background-color: lightblue;
+    background-color: cyan;
 }
 
-/* The top of the page */
+/* MESSY HEADER */
 
 header {
     background-color: yellow;
-    border: 4px solid red;
-    padding: 10px;
-    text-align: center;
-    transform: rotate(-1deg);
+    color: red;
+    border: 10px dashed purple;
+    padding: 5px;
+    text-align: left;
+    transform: rotate(-3deg);
+    margin: 30px 5px 10px 50px;
 }
 
 h1 {
-    color: purple;
-    font-size: 40px;
+    font-size: 45px;
+    color: blue;
+    text-decoration: underline;
 }
 
-/* Links to other pages */
+/* NAVIGATION */
 
 nav {
-    background-color: black;
-    padding: 12px;
-    text-align: center;
+    background-color: red;
+    padding: 20px;
+    text-align: left;
+    width: 75%;
+    transform: rotate(2deg);
+    margin-left: 30px;
 }
 
 nav a {
     display: inline-block;
-    background-color: lime;
-    color: red;
-    padding: 10px;
-    margin: 5px;
-    border: 3px dashed orange;
+    background-color: yellow;
+    color: blue;
+    padding: 15px;
+    margin: 15px;
+    border: 5px dotted green;
+    font-size: 20px;
 }
 
-/* Main content */
+nav a:nth-child(2) {
+    transform: rotate(15deg);
+}
+
+nav a:nth-child(3) {
+    transform: rotate(-10deg);
+}
+
+/* RANDOM CONTENT */
 
 main {
-    background-color: white;
-    border: 5px solid blue;
-    margin: 20px;
-    padding: 15px;
+    background-color: orange;
+    border: 8px solid purple;
+    margin: 5px 80px 30px 15px;
+    padding: 10px;
+    width: 80%;
+    transform: rotate(-1deg);
 }
 
 h2 {
-    background-color: orange;
-    padding: 8px;
-    border: 2px solid red;
+    background-color: lime;
+    color: red;
+    font-size: 35px;
+    border: 5px dashed blue;
+    padding: 5px;
+    width: 60%;
+    transform: rotate(3deg);
 }
 
 p {
-    background-color: lightyellow;
-    padding: 10px;
-    margin: 15px;
-    border: 2px dashed green;
+    background-color: yellow;
+    color: purple;
+    font-size: 20px;
+    padding: 15px;
+    border: 4px dotted red;
+    margin: 30px 5px;
 }
 
-/* Picture area */
+/* MESSY PICTURE AREA */
 
 .picture-box {
     position: relative;
-    height: 330px;
-    background-color: yellow;
-    border: 4px dotted purple;
-    margin: 20px;
+    height: 480px;
+    background-color: red;
+    border: 8px dashed lime;
+    margin: 5px;
 }
 
-/* Pictures overlap each other */
+/* PICTURES OVERLAP EACH OTHER */
 
 .picture-box img {
     position: absolute;
-    width: 180px;
-    height: 140px;
-    border: 5px solid white;
-    padding: 3px;
-    background-color: lime;
+    width: 220px;
+    height: 170px;
+    border: 8px solid yellow;
+    padding: 5px;
+    background-color: blue;
 }
 
-/* Picture positions */
-
 .pic1 {
-    top: 15px;
-    left: 2%;
-    transform: rotate(-8deg);
+    top: 10px;
+    left: 5%;
+    transform: rotate(20deg);
 }
 
 .pic2 {
-    top: 95px;
-    left: 20%;
-    transform: rotate(9deg);
+    top: 100px;
+    left: 25%;
+    transform: rotate(-25deg);
 }
 
 .pic3 {
-    top: 25px;
-    left: 42%;
-    transform: rotate(-4deg);
+    top: 30px;
+    left: 45%;
+    transform: rotate(35deg);
 }
 
 .pic4 {
-    top: 120px;
-    left: 63%;
-    transform: rotate(7deg);
+    top: 220px;
+    left: 60%;
+    transform: rotate(-15deg);
 }
 
-/* Fixed message in the corner */
+/* RANDOM STICKER */
 
 .sticker {
     position: fixed;
-    bottom: 10px;
-    right: 10px;
+    bottom: 20px;
+    right: 5px;
     background-color: red;
-    color: white;
-    padding: 10px;
-    border: 3px solid yellow;
+    color: yellow;
+    font-size: 25px;
+    padding: 20px;
+    border: 8px dotted blue;
+    transform: rotate(15deg);
 }
 
-/* Links that look like buttons */
+/* BIG RANDOM LINKS */
 
 .big-link {
     display: block;
-    width: 180px;
-    background-color: purple;
-    color: white;
-    padding: 12px;
-    margin: 20px auto;
+    width: 200px;
+    background-color: blue;
+    color: yellow;
+    padding: 20px;
+    margin: 40px 5px;
     text-align: center;
-    border: 4px solid yellow;
+    border: 8px dashed red;
+    font-size: 25px;
+    transform: rotate(-8deg);
 }
 
-/* Bottom of the page */
+/* FOOTER */
 
 footer {
     background-color: black;
-    color: white;
-    text-align: center;
-    padding: 15px;
+    color: lime;
+    padding: 30px;
+    font-size: 25px;
+    text-align: right;
+    border: 8px solid red;
+    transform: rotate(2deg);
 }
