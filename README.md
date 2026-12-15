@@ -1,31 +1,84 @@
-COSTCO WEBSITE PROJECT
+# THE WORST WEBSITE EVER!!!
 
-PROJECT DESCRIPTION
-This is a three-page educational website about Costco. It was created using HTML and CSS to demonstrate website design principles and CSS properties.
+Welcome to my website! This is a website designed to look
+as chaotic, confusing, colorful, and ugly as possible.
 
-FILES INCLUDED
-1. index.html - Home page introducing Costco. It includes the updated Fresh Produce, Electronics, and Clothing and Essentials image links.
-2. page1.html - Information about Costco, its history, products, and CSS demonstrations.
-3. page2.html - Research about websites with unusual or dated designs and the design principle of contrast.
-4. styles.css - Controls the colors, fonts, spacing, layout, and positioning of all three pages.
+The goal is to demonstrate HTML and CSS skills while
+intentionally breaking good website design principles.
 
-HOW TO OPEN THE WEBSITE
-1. Keep all four files in the same folder.
-2. Open the folder on your computer.
-3. Double-click index.html to open the Home page in a web browser.
-4. Use the navigation bar to move between Home, Page 1, and Page 2.
+## Website Pages
 
-WEBSITE REQUIREMENTS DEMONSTRATED
-- Three connected HTML pages.
-- Navigation links on every page.
-- At least 10 image elements across the website.
-- CSS Box Model: borders, padding, and margins.
-- Inline and block elements.
-- Float-left and float-right.
-- Relative positioning.
-- Absolute positioning.
-- Different background colors for each page.
-- Research about poorly designed websites.
-- Design principle of contrast.
+This website contains 3 connected web pages:
 
+- **Home:** index.html
+- **Page 1:** page1.html
+- **Page 2:** page2.html
 
+Each page contains navigation links to all three pages.
+
+## Website Features
+
+### 1. Three Web Pages
+All three pages are connected using HTML navigation links.
+
+### 2. Pictures
+The website contains 12 pictures across the three pages.
+
+### 3. Design Principles
+The website intentionally uses:
+- Clashing colors
+- Poor alignment
+- Different font sizes
+- Random rotations
+- Uneven spacing
+- Excessive borders
+
+### 4. CSS Box Model
+The website demonstrates:
+- Content
+- Padding
+- Border
+- Margin
+
+### 5. Inline vs Block Elements
+Examples include:
+- Inline: span
+- Block: div, p, h1, h2
+
+### 6. Positioning Elements
+The website demonstrates:
+- Relative positioning
+- Absolute positioning
+- Fixed positioning
+- Sticky positioning
+
+### 7. Different Background Colors
+
+Each page has a different background:
+
+- Home: Neon Green
+- Page 1: Hot Pink
+- Page 2: Bright Cyan
+
+## Files Included
+
+| File | Purpose |
+|---|---|
+| index.html | Home page |
+| page1.html | Page 1 |
+| page2.html | Page 2 |
+| styles.css | Website styling |
+| README.md | Project information |
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- GitHub Pages
+
+## Conclusion
+
+This website demonstrates basic HTML and CSS
+while intentionally using terrible design choices.
+
+Thank you for visiting the worst website ever!!!
