@@ -1,281 +1,155 @@
-/* =====================================
-   THE WORST WEBSITE EVER
-   INTENTIONALLY TERRIBLE DESIGN
-===================================== */
-
-* {
-  box-sizing: border-box;
-}
+/* My simple but messy website */
 
 body {
-  margin: 0;
-  font-family: "Comic Sans MS", cursive;
-  color: #151515;
-  overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    margin: 10px;
 }
 
-/* DIFFERENT BACKGROUND COLORS */
+/* Different background colors */
 
-body.home {
-  background: #b6ff00;
+.home {
+    background-color: lightgreen;
 }
 
-body.page-one {
-  background: #ff62d5;
+.page-one {
+    background-color: pink;
 }
 
-body.page-two {
-  background: #54eaff;
+.page-two {
+    background-color: lightblue;
 }
 
-/* HEADER */
+/* The top of the page */
 
 header {
-  background: repeating-linear-gradient(
-    45deg,
-    yellow,
-    yellow 12px,
-    red 12px,
-    red 24px
-  );
-
-  border: 9px dashed purple;
-  margin: 13px;
-  padding: 18px;
-  text-align: center;
-  transform: rotate(-1deg);
+    background-color: yellow;
+    border: 4px solid red;
+    padding: 10px;
+    text-align: center;
+    transform: rotate(-1deg);
 }
 
 h1 {
-  color: blue;
-  font-size: clamp(2rem, 7vw, 5rem);
-  text-shadow: 4px 4px lime, 7px 7px hotpink;
-  margin: 4px;
+    color: purple;
+    font-size: 40px;
 }
 
-/* NAVIGATION BAR */
+/* Links to other pages */
 
 nav {
-  background: #111;
-  padding: 16px;
-  text-align: center;
-
-  position: sticky;
-  top: 0;
-  z-index: 100;
-
-  border: 7px ridge orange;
+    background-color: black;
+    padding: 12px;
+    text-align: center;
 }
 
 nav a {
-  display: inline-block;
-
-  background: cyan;
-  color: red;
-
-  border: 5px dotted purple;
-  padding: 12px 22px;
-  margin: 8px;
-
-  font-size: 23px;
-  font-weight: 900;
-
-  transform: rotate(3deg);
+    display: inline-block;
+    background-color: lime;
+    color: red;
+    padding: 10px;
+    margin: 5px;
+    border: 3px dashed orange;
 }
 
-nav a:hover {
-  background: yellow;
-  color: blue;
-}
-
-/* MAIN CONTENT */
+/* Main content */
 
 main {
-  padding: 20px;
-  margin: 25px auto;
-
-  width: min(96%, 1100px);
-
-  background: rgba(255,255,255,.72);
-
-  border: 12px groove blue;
+    background-color: white;
+    border: 5px solid blue;
+    margin: 20px;
+    padding: 15px;
 }
-
-/* HEADINGS */
 
 h2 {
-  background: orange;
-  display: block;
-
-  padding: 12px;
-  border: 5px solid red;
+    background-color: orange;
+    padding: 8px;
+    border: 2px solid red;
 }
-
-/* PARAGRAPHS */
 
 p {
-  background: #fff;
-
-  border: 4px dashed green;
-  padding: 13px;
-  margin: 18px 4px;
-
-  line-height: 1.5;
+    background-color: lightyellow;
+    padding: 10px;
+    margin: 15px;
+    border: 2px dashed green;
 }
 
-/* INLINE ELEMENT */
+/* Picture area */
 
-.inline-demo {
-  display: inline;
-
-  background: yellow;
-  border: 3px solid red;
-  padding: 5px;
+.picture-box {
+    position: relative;
+    height: 330px;
+    background-color: yellow;
+    border: 4px dotted purple;
+    margin: 20px;
 }
 
-/* IMAGE COLLECTION */
+/* Pictures overlap each other */
 
-.image-wall {
-  display: flex;
-  flex-wrap: wrap;
-
-  gap: 18px;
-  align-items: center;
-  justify-content: space-around;
-
-  padding: 18px;
-
-  border: 10px double purple;
-  background: #ffef00;
+.picture-box img {
+    position: absolute;
+    width: 180px;
+    height: 140px;
+    border: 5px solid white;
+    padding: 3px;
+    background-color: lime;
 }
 
-/* IMAGES */
+/* Picture positions */
 
-.image-wall img {
-  width: 190px;
-  height: 145px;
-
-  object-fit: cover;
-
-  border: 8px outset hotpink;
-  padding: 5px;
-  margin: 7px;
-
-  background: lime;
-
-  box-shadow: 9px 9px 0 blue;
+.pic1 {
+    top: 15px;
+    left: 2%;
+    transform: rotate(-8deg);
 }
 
-/* ROTATE RANDOM IMAGES */
-
-.image-wall img:nth-child(odd) {
-  transform: rotate(7deg);
+.pic2 {
+    top: 95px;
+    left: 20%;
+    transform: rotate(9deg);
 }
 
-.image-wall img:nth-child(even) {
-  transform: rotate(-6deg);
+.pic3 {
+    top: 25px;
+    left: 42%;
+    transform: rotate(-4deg);
 }
 
-/* POSITIONING PLAYGROUND */
-
-.position-playground {
-  position: relative;
-
-  min-height: 210px;
-
-  background: repeating-linear-gradient(
-    90deg,
-    #fff 0 20px,
-    #aaa 20px 40px
-  );
-
-  border: 8px solid black;
-
-  margin: 30px 0;
-  padding: 15px;
+.pic4 {
+    top: 120px;
+    left: 63%;
+    transform: rotate(7deg);
 }
 
-/* ABSOLUTE POSITIONING */
+/* Fixed message in the corner */
 
-.absolute-sticker {
-  position: absolute;
-
-  right: 12px;
-  top: 18px;
-
-  background: red;
-  color: white;
-
-  padding: 12px;
-  border: 5px dotted yellow;
-
-  transform: rotate(12deg);
-  font-size: 22px;
+.sticker {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border: 3px solid yellow;
 }
 
-/* FIXED POSITIONING */
+/* Links that look like buttons */
 
-.fixed-sticker {
-  position: fixed;
-
-  right: 5px;
-  bottom: 5px;
-
-  z-index: 200;
-
-  background: purple;
-  color: white;
-
-  padding: 10px;
-  border: 4px solid yellow;
-
-  font-size: 12px;
+.big-link {
+    display: block;
+    width: 180px;
+    background-color: purple;
+    color: white;
+    padding: 12px;
+    margin: 20px auto;
+    text-align: center;
+    border: 4px solid yellow;
 }
 
-/* BUTTONS */
-
-.big-button {
-  display: block;
-
-  width: fit-content;
-
-  background: blue;
-  color: white;
-
-  padding: 18px;
-  margin: 25px auto;
-
-  border: 8px ridge yellow;
-
-  font-size: 22px;
-}
-
-/* FOOTER */
+/* Bottom of the page */
 
 footer {
-  background: black;
-  color: lime;
-
-  padding: 30px;
-  text-align: center;
-
-  border-top: 12px dotted red;
-  margin-top: 40px;
-}
-
-/* RANDOM TEXT STYLES */
-
-.tiny {
-  font-size: 10px;
-}
-
-.giant {
-  font-size: 38px;
-  color: red;
-}
-
-.marquee-look {
-  color: purple;
-  font-size: 30px;
-  font-weight: bold;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
 }
