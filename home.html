@@ -1,21 +1,69 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Costco - Home</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Costco Wholesale | Home</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="home">
+  <header>
+    <h1 class="logo">COST<span>CO</span></h1>
+    <p class="tagline">Wholesale shopping, big selection, member value</p>
+  </header>
 
-    <h1>Welcome to Costco</h1>
+  <nav aria-label="Main navigation">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="page1.html">Page 1</a>
+    <a href="page2.html">Page 2</a>
+  </nav>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="page1.html">Page 1</a>
-        <a href="page2.html">Page 2</a>
-    </nav>
+  <main>
+    <section class="hero">
+      <img src="https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=1400&q=85" alt="Grocery store shelves filled with products">
+      <div class="hero-label">
+        Welcome to Costco<br>
+        Discover the warehouse shopping experience.
+      </div>
+    </section>
 
-    <h2>Home Page</h2>
-    <p>Welcome to my Costco website!</p>
+    <section class="panel">
+      <h2>What is Costco?</h2>
+      <p>Costco is a membership warehouse club. It sells a wide variety of products, including groceries, electronics, clothing, home supplies, and more. Its business idea is to keep operating costs low and offer members value on the products it selects.</p>
 
+      <div class="callout">
+        <strong>Did you know?</strong> The first Costco warehouse opened in Seattle, Washington, in 1983. The earlier Price Club warehouse concept began in San Diego in 1976.
+      </div>
+
+      <p>Use the navigation links above to learn more about Costco and explore the design research for this website.</p>
+    </section>
+
+    <section class="panel">
+      <h2>A look inside the warehouse</h2>
+      <div class="gallery">
+        <figure class="photo-card">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=85" alt="Fresh fruits and vegetables">
+          <figcaption>Fresh produce</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=85" alt="Electronic devices on display">
+          <figcaption>Electronics</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=85" alt="Clothing displayed in a retail store">
+          <figcaption>Clothing and essentials</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Costco Website Project | Student-created educational website</p>
+    <p><a href="https://www.costco.com/" target="_blank" rel="noopener">Visit Costco's official website</a></p>
+  </footer>
+
+  <div class="fixed-note">Student project</div>
 </body>
 </html>
